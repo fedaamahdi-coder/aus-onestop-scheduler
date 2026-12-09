@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/guidesetupview.tsx","./src/components/hoursexportview.tsx","./src/components/scheduleeditorview.tsx","./src/components/teamavailabilityview.tsx","./src/utils/csv.ts","./src/utils/exportimport.ts","./src/utils/scheduler.ts"],"version":"5.9.3"}
